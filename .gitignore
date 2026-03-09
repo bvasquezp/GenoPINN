@@ -1,0 +1,24 @@
+# Entorno y Dependencias
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datos (No subir por tamaño o privacidad)
+data/raw/
+data/processed/
+data/external/
+
+# Resultados y Checkpoints
+checkpoints/*.pt
+results/
+*.png
+*.jpg
+*.log
+
+# Otros
+.DS_Store
+.idea/
+.vscode/
+*.bak
+*.tmp
