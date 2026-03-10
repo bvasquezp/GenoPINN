@@ -1,4 +1,4 @@
-# 🧬🧠 GenoPINN
+# GenoPINN
 
 **Redes Neuronales Físicamente Informadas con Integración Transcriptómica Single-Cell para la Predicción de Permeabilidad**
 
