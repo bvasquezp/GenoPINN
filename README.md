@@ -57,7 +57,7 @@ GenoPINN/
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/GenoPINN.git
+git clone https://github.com/bvasquezp/GenoPINN.git
 cd GenoPINN
 
 # Create virtual environment
@@ -72,6 +72,8 @@ pip install -e .
 ```
 
 ## Usage
+
+> El repositorio no incluye datos. Para probar el flujo sin descargar nada, `python scripts/prepare_data.py --use-mock` genera un conjunto **sintético**; los resultados obtenidos con él no tienen validez científica.
 
 ### 1. Data Processing
 
